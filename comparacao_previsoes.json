@@ -4480,26 +4480,223 @@
           ]
         }
       }
+    },
+    {
+      "round": 22,
+      "race_name": "Qatar Grand Prix",
+      "date": "2026-11-29",
+      "scenarios": {
+        "real": {
+          "hits": 9,
+          "drivers": [
+            {
+              "driver": "Antonelli",
+              "team": "Mercedes",
+              "prob": 0.898,
+              "grid": 2,
+              "result": "P1",
+              "top10": true
+            },
+            {
+              "driver": "Russell",
+              "team": "Mercedes",
+              "prob": 0.8951,
+              "grid": 1,
+              "result": "P2",
+              "top10": true
+            },
+            {
+              "driver": "Hamilton",
+              "team": "Ferrari",
+              "prob": 0.8472,
+              "grid": 9,
+              "result": "P6",
+              "top10": true
+            },
+            {
+              "driver": "Leclerc",
+              "team": "Ferrari",
+              "prob": 0.8443,
+              "grid": 7,
+              "result": "P7",
+              "top10": true
+            },
+            {
+              "driver": "Norris",
+              "team": "McLaren",
+              "prob": 0.8297,
+              "grid": 3,
+              "result": "P5",
+              "top10": true
+            },
+            {
+              "driver": "Hadjar",
+              "team": "Red Bull",
+              "prob": 0.8229,
+              "grid": 5,
+              "result": "P8",
+              "top10": true
+            },
+            {
+              "driver": "Piastri",
+              "team": "McLaren",
+              "prob": 0.8075,
+              "grid": 4,
+              "result": "P3",
+              "top10": true
+            },
+            {
+              "driver": "Max Verstappen",
+              "team": "Red Bull",
+              "prob": 0.8066,
+              "grid": 6,
+              "result": "P4",
+              "top10": true
+            },
+            {
+              "driver": "Lawson",
+              "team": "Racing Bulls",
+              "prob": 0.6212,
+              "grid": 10,
+              "result": "P9",
+              "top10": true
+            },
+            {
+              "driver": "Arvid Lindblad",
+              "team": "Racing Bulls",
+              "prob": 0.6209,
+              "grid": 8,
+              "result": "Abandono",
+              "top10": false
+            }
+          ],
+          "missed": [
+            {
+              "driver": "Bortoleto",
+              "team": "Audi",
+              "result": "P10",
+              "pred_rank": 14,
+              "prob": 0.2874,
+              "grid": 13
+            }
+          ]
+        },
+        "pre": {
+          "hits": 9,
+          "drivers": [
+            {
+              "driver": "Antonelli",
+              "team": "Mercedes",
+              "prob": 0.8901,
+              "grid": 2,
+              "result": "P1",
+              "top10": true
+            },
+            {
+              "driver": "Russell",
+              "team": "Mercedes",
+              "prob": 0.8847,
+              "grid": 1,
+              "result": "P2",
+              "top10": true
+            },
+            {
+              "driver": "Hamilton",
+              "team": "Ferrari",
+              "prob": 0.866,
+              "grid": 9,
+              "result": "P6",
+              "top10": true
+            },
+            {
+              "driver": "Leclerc",
+              "team": "Ferrari",
+              "prob": 0.8557,
+              "grid": 7,
+              "result": "P7",
+              "top10": true
+            },
+            {
+              "driver": "Norris",
+              "team": "McLaren",
+              "prob": 0.8189,
+              "grid": 3,
+              "result": "P5",
+              "top10": true
+            },
+            {
+              "driver": "Max Verstappen",
+              "team": "Red Bull",
+              "prob": 0.8066,
+              "grid": 6,
+              "result": "P4",
+              "top10": true
+            },
+            {
+              "driver": "Hadjar",
+              "team": "Red Bull",
+              "prob": 0.8012,
+              "grid": 5,
+              "result": "P8",
+              "top10": true
+            },
+            {
+              "driver": "Piastri",
+              "team": "McLaren",
+              "prob": 0.7894,
+              "grid": 4,
+              "result": "P3",
+              "top10": true
+            },
+            {
+              "driver": "Lawson",
+              "team": "Racing Bulls",
+              "prob": 0.6066,
+              "grid": 10,
+              "result": "P9",
+              "top10": true
+            },
+            {
+              "driver": "Arvid Lindblad",
+              "team": "Racing Bulls",
+              "prob": 0.5468,
+              "grid": 8,
+              "result": "Abandono",
+              "top10": false
+            }
+          ],
+          "missed": [
+            {
+              "driver": "Bortoleto",
+              "team": "Audi",
+              "result": "P10",
+              "pred_rank": 14,
+              "prob": 0.2794,
+              "grid": 13
+            }
+          ]
+        }
+      }
     }
   ],
   "summary": {
     "real": {
-      "races": 21,
-      "hits": 161,
-      "possible": 210,
-      "accuracy": 0.7922,
-      "auc": 0.8638,
+      "races": 22,
+      "hits": 170,
+      "possible": 220,
+      "accuracy": 0.7975,
+      "auc": 0.8689,
       "perfect": 2
     },
     "pre": {
-      "races": 20,
-      "hits": 153,
-      "possible": 200,
-      "accuracy": 0.7886,
-      "auc": 0.8606,
+      "races": 21,
+      "hits": 162,
+      "possible": 210,
+      "accuracy": 0.7922,
+      "auc": 0.8658,
       "perfect": 0
     }
   },
-  "last_race": "Las Vegas Grand Prix",
-  "last_round": 21
+  "last_race": "Qatar Grand Prix",
+  "last_round": 22
 }

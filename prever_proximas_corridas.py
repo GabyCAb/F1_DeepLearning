@@ -57,6 +57,15 @@ GRID_REAL = {
         "arvid_lindblad": 12, "sainz": 13, "leclerc": 14, "colapinto": 15, "gasly": 16,
         "stroll": 17, "bottas": 18, "bortoleto": 19, "hamilton": 20, "max_verstappen": 21, "perez": 22,
     },
+    # GP do Catar 2026 (rodada 22): grid oficial após punições (Câmara -3 por atrapalhar Bortoleto
+    # no Q2, de 15º para 18º; Pérez -5 pelo toque em Las Vegas, sem efeito por já largar em 22º).
+    # Fontes: crash.net, the-race.com, planetf1.com (28/11/2026).
+    22: {
+        "russell": 1, "antonelli": 2, "norris": 3, "piastri": 4, "hadjar": 5, "max_verstappen": 6,
+        "leclerc": 7, "arvid_lindblad": 8, "hamilton": 9, "lawson": 10, "bearman": 11, "gasly": 12,
+        "bortoleto": 13, "colapinto": 14, "hulkenberg": 15, "sainz": 16, "albon": 17,
+        "rafael_camara": 18, "alonso": 19, "stroll": 20, "bottas": 21, "perez": 22,
+    },
 }
 
 NUMERIC = ["grid", "lat", "long", "season", "driver_avg_pos_season", "constructor_avg_points_season"]

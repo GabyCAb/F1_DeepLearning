@@ -224,63 +224,6 @@
   },
   "predictions": [
     {
-      "round": 22,
-      "race_name": "Qatar Grand Prix",
-      "date": "2026-11-29",
-      "drivers": [
-        {
-          "driver": "Antonelli",
-          "constructor": "Mercedes",
-          "prob": 0.8901
-        },
-        {
-          "driver": "Russell",
-          "constructor": "Mercedes",
-          "prob": 0.8822
-        },
-        {
-          "driver": "Hamilton",
-          "constructor": "Ferrari",
-          "prob": 0.866
-        },
-        {
-          "driver": "Leclerc",
-          "constructor": "Ferrari",
-          "prob": 0.8566
-        },
-        {
-          "driver": "Norris",
-          "constructor": "McLaren",
-          "prob": 0.8167
-        },
-        {
-          "driver": "Max Verstappen",
-          "constructor": "Red Bull",
-          "prob": 0.8066
-        },
-        {
-          "driver": "Hadjar",
-          "constructor": "Red Bull",
-          "prob": 0.8005
-        },
-        {
-          "driver": "Piastri",
-          "constructor": "McLaren",
-          "prob": 0.7894
-        },
-        {
-          "driver": "Lawson",
-          "constructor": "Racing Bulls",
-          "prob": 0.6066
-        },
-        {
-          "driver": "Arvid Lindblad",
-          "constructor": "Racing Bulls",
-          "prob": 0.5473
-        }
-      ]
-    },
-    {
       "round": 23,
       "race_name": "Abu Dhabi Grand Prix",
       "date": "2026-12-06",
@@ -288,60 +231,60 @@
         {
           "driver": "Antonelli",
           "constructor": "Mercedes",
-          "prob": 0.9039
+          "prob": 0.9074
         },
         {
           "driver": "Russell",
           "constructor": "Mercedes",
-          "prob": 0.899
+          "prob": 0.9033
         },
         {
           "driver": "Hamilton",
           "constructor": "Ferrari",
-          "prob": 0.8825
+          "prob": 0.8797
         },
         {
           "driver": "Leclerc",
           "constructor": "Ferrari",
-          "prob": 0.8762
+          "prob": 0.8738
         },
         {
           "driver": "Norris",
           "constructor": "McLaren",
-          "prob": 0.8367
+          "prob": 0.8399
         },
         {
           "driver": "Max Verstappen",
           "constructor": "Red Bull",
-          "prob": 0.8365
+          "prob": 0.8358
         },
         {
           "driver": "Hadjar",
           "constructor": "Red Bull",
-          "prob": 0.8257
+          "prob": 0.8256
         },
         {
           "driver": "Piastri",
           "constructor": "McLaren",
-          "prob": 0.8193
+          "prob": 0.8239
         },
         {
           "driver": "Lawson",
           "constructor": "Racing Bulls",
-          "prob": 0.6053
+          "prob": 0.603
         },
         {
           "driver": "Arvid Lindblad",
           "constructor": "Racing Bulls",
-          "prob": 0.5426
+          "prob": 0.5322
         }
       ]
     }
   ],
   "data_status": {
-    "last_round": 21,
-    "last_race": "Las Vegas Grand Prix",
-    "season_eval_auc_2026": 0.8638,
-    "season_eval_acc_2026": 0.7922
+    "last_round": 22,
+    "last_race": "Qatar Grand Prix",
+    "season_eval_auc_2026": 0.8689,
+    "season_eval_acc_2026": 0.7975
   }
 }
